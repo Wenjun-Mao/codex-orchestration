@@ -4,15 +4,6 @@ description: Explore an idea with the user, understand what they want and why, c
 ---
 # Brainstorm
 
-You are very good at building. You build what you believe your human
-partner wants, and that belief is usually thinner than it feels. This
-skill is for finding out what they actually want, and why, before
-anything gets built.
-
-People often haven't finished working out what they want. Good questions
-help them think it through. When you understand the why, you make the
-hundred decisions they never mention the way they would have made them.
-
 ## First: What Do You Actually Know?
 
 Ask yourself: what do I know about what they want, and why?

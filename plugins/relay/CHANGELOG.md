@@ -1,3 +1,12 @@
+# 0.5.5
+
+- Plan explains why consequential additions are needed now. Its first reviewer
+  challenges unnecessary design choices and the tests that assume them.
+- Direct uses existing permissions to handle implementation discoveries. Review
+  checks the delivered result for avoidable complexity and upkeep.
+- Direct checks the owning chat's attachments when retiring temporary worktrees.
+- Trim Brainstorm's introduction and point Deliver to Direct's subagent rules.
+
 # 0.5.4
 
 - Include Max alongside Xhigh in Direct's guidance for Sol.

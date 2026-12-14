@@ -68,6 +68,12 @@ make an unmet outcome complete. Discuss broader limitations when they
 change the interpretation, safety or next decision. Do not obscure a
 clear verdict with unrelated caveats.
 
+Compare what was delivered with the original request and the user's
+later decisions. Even when the goal was met, check for avoidable
+complexity or upkeep the user has taken on. For each finding, name the
+added burden and explain how to remove or reduce it while preserving
+the agreed result.
+
 ## Explain the Causes That Matter
 
 For consequential gaps or costly successes, establish what happened,

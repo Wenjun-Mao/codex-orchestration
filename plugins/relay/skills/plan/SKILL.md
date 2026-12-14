@@ -62,10 +62,19 @@ need a separate real-world trial.
 
 ## Make the Work Executable
 
-Describe the steps in a useful order, with the relevant components,
-source entrypoints, dependencies and checks. An implementer should be
-able to find the work and understand why it is needed. They should
-still have room to make ordinary engineering decisions.
+Describe the steps in a useful order. Identify the existing components,
+source entrypoints, dependencies and checks involved.
+
+When a step adds a feature, abstraction or piece of infrastructure the
+user will have to understand, operate or maintain, explain in that step
+why it's needed now. Leave out additions justified only by hypothetical
+future uses. For example, importing CSV files may require a parser.
+A framework for plugging in other formats needs its own justification.
+
+Settle consequential choices when the evidence allows. If a choice
+depends on something the Director will learn during implementation,
+say what evidence would settle it and what the Director may decide.
+Leave routine engineering choices to the implementer.
 
 - Resolve uncertain feasibility before committing to expensive work
   that depends on it. A small probe should answer a specific question
@@ -81,9 +90,11 @@ still have room to make ordinary engineering decisions.
   into each worker's work instructions. The two planning-review roles
   below have their own explicit settings.
 
-Do not prewrite every line of code or every possible command. Give
-enough detail to make the work actionable without locking the
-implementer into guesses that should be tested during implementation.
+When behavior is open to interpretation, give a concrete example and
+its expected result. A few test assertions may express it best. Specify
+an exact interface when another task depends on it, or sketch an
+algorithm when the design depends on how it works. Leave routine code
+and test setup to implementation.
 
 ## Resolve Foreseeable Permissions Before the Run
 
@@ -167,6 +178,24 @@ and acceptance check passes but the intended result still fails.
 It should identify the wording that permits that outcome and propose
 the smallest correction. If it can't find such a case, it should
 explain which planned evidence rules it out.
+
+Also check whether the plan turns a design choice into a requirement.
+For each addition you question, name a simpler approach and check it
+against the user's goal, the codebase and current constraints. What
+would fail if the team took that approach?
+
+Suppose the user asks for CSV import. The plan introduces a plugin
+system for supporting multiple file formats and includes a test proving
+that another format can be added without modifying existing code.
+
+A simple CSV importer would fail that test. But does the user actually
+need extensibility? If the requirement came from the planner's own
+design, question both the plugin system and the test that requires it.
+
+If the simpler approach preserves the agreed result and the evidence
+needed to prove it, point to the step that can be simplified or removed.
+If a fact is missing, check that the plan explains how the Director can
+resolve it.
 
 The reviewer should also check whether an implementer has enough
 information to proceed. Deal with questions according to who can

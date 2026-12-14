@@ -146,6 +146,15 @@ to risk. Give reviewers the agreed outcome and the assistance actually
 used, along with the artifacts. Read full history only to answer a
 specific question. Relay has no acceptance command.
 
+Check whether substantial additions in the diff serve a current need.
+When the agreed result requires work the plan missed, decide how to
+proceed within existing permissions. For consequential changes, explain
+in the normal handoff what you learned and why the simpler approach
+fell short. Leave optional enhancements out.
+
+When suggesting a simplification, identify what becomes easier to
+understand and how to preserve the behavior existing callers rely on.
+
 ## Step Back at Meaningful Checkpoints
 
 Reviewing a worker's result answers whether that assignment passed.
@@ -186,16 +195,14 @@ Direct creates no hook, timer, binding or automation.
 
 ## Finish and Retire the Assignment
 
-Use the same project-wrapper or core Review route to judge the agreed
-outcome before discussing broader ambitions. Recognize valid bounded
-success. If the result is missing, distinguish a plan whose checks were
-insufficient from execution that omitted required evidence. Ordinary
-closeout can be brief.
+Use the project's review wrapper or `relay:review` for the final
+assessment. Reuse a recent assessment if it covers the final state.
+If the result is missing, distinguish a plan whose checks were
+insufficient from execution that omitted required evidence.
 
-If the outcome cannot be achieved within the actual scope, permissions
-or limits, retain useful partial results and report the gap accurately.
-Follow native Goal rules for status. Required publication and cleanup
-still matter, but completing them cannot replace an unmet product result.
+If the work must stop short, preserve useful results and report the
+gap. Follow native Goal rules for status and complete required
+publication and cleanup.
 
 Reuse a worker's task for checkpoints and fixes within the same
 assignment. After completion and review, archive it. For a separate

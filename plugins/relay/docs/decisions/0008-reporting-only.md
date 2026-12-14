@@ -293,3 +293,14 @@ shared model guide, including the visual and writing role for Terra and
 focused, repeatable assignments for Luna. Deliver follows it when the worker
 chooses a model. [Plan](../../skills/plan/SKILL.md#use-explicit-reviewer-settings)
 specifies GPT-6.2 Sol for its two independent reviewers.
+
+## Scope and maintenance — 0.5.5 (2026-12-14)
+
+A plan can make an unnecessary feature look essential by adding a test for it.
+Plan's first reviewer checks proposed additions against the user's goal and
+current project constraints. Direct can resolve newly discovered needs within
+existing permissions and explains consequential choices in the handoff. Review
+checks what the user actually has to learn, operate or maintain.
+
+Retiring a checkout can leave a stale link in the owning chat. Direct verifies
+the assignment's attachments during cleanup and preserves uncertain links.

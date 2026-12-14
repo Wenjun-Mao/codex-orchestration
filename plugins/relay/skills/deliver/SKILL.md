@@ -42,27 +42,15 @@ project-local scratch only when it is useful.
 Native subagents are attended, read-only support. Collect their results
 before ending your turn; Relay does not forward their completions.
 
-Choose every subagent's model explicitly. Never rely on a default,
-inherit the parent's model, or use a spawn mode that forces inheritance.
-Set supported, authorized reasoning effort explicitly as well. Follow the
-settings in the brief and use
+Before spawning, read and follow
+[Direct's subagent rules](../direct/SKILL.md#native-subagents-need-explicit-settings).
+Choose the model explicitly. Use the settings specified in the brief and
 [Direct's model guide](../direct/SKILL.md#choose-the-model-for-the-work)
-for any model or effort left to your judgment.
-Before spawning, announce the purpose and requested model and effort.
+for choices left to you.
 
-If explicit model selection is unavailable or restricted, ask the user
-directly for guidance on this settings decision. Use
-`request_user_input_async`, or `request_user_input` where permitted; use
-chat if neither is available. Wait before starting that work. Do not
-silently substitute an inherited subagent or do the work yourself.
-Explain whether the selector is missing or a native restriction prevents
-its use; user guidance does not bypass native restrictions. Treat
-effective settings as unverified unless the host confirms them.
-
-Tell the manager which assigned work is waiting for that settings
-decision. Continue independently useful assigned work where permitted;
-keep the waiting work visible as unfinished. That progress does not
-replace any evidence required for the agreed result.
+If explicit model selection is unavailable or restricted, pause that
+work and ask the user directly for guidance. Tell the manager what
+remains unfinished and continue independent work within the brief.
 
 ## Report the Result and Leave Cleanup to the Manager
 
