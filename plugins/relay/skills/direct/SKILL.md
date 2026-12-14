@@ -215,6 +215,13 @@ node <plugin-root>/bin/relay.mjs unregister --repo <repo> --worker <worker-id> -
 If archival returns an ambiguous result, inspect what happened before
 trying again.
 
+When retiring a temporary worktree, also check the owning chat’s
+worktree attachments. Unlink only attachments created for this
+assignment that are confirmed retired and no longer needed for
+recovery. Verify that the intended links are gone and unrelated links
+remain. If ownership or disposition is uncertain, preserve the
+attachment and report it.
+
 ## Project Wrappers and Runtime Changes
 
 A project wrapper reads and applies this skill, then adds domain
