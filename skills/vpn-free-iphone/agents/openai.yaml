@@ -1,0 +1,6 @@
+interface:
+  display_name: "VPN-Free iPhone Access"
+  short_description: "Plan private web app access on iPhone without a VPN"
+  default_prompt: "Use $vpn-free-iphone to plan iPhone access for this app."
+policy:
+  allow_implicit_invocation: false
