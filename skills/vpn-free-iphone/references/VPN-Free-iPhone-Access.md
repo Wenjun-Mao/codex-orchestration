@@ -119,9 +119,13 @@ handoff. Select the ones that apply. For a working installation, start with
 ### Prepare without the owner
 
 - Stage a conspicuously labeled fictional sample. Separate its records,
-  sessions, grants, drafts, receipts and jobs from live state. Exercise the
-  installed build with its actual assets and mounts. Check signed-out denial,
-  private actions, small screens, larger text, interrupted loads and offline return.
+  sessions, grants, drafts, receipts and jobs from live state. Before the
+  trial, verify that the app and its workers route provider calls to test
+  substitutes or block them, including read-only calls. Keep any necessary
+  live checks separate and within the owner's authorization.
+- Exercise the installed build with its actual assets and mounts. Check
+  signed-out denial, private actions, small screens, larger text, interrupted
+  loads and offline return.
 - For passkeys, use maintained [WebAuthn](https://www.w3.org/TR/webauthn-3/)
   support. Verify the expected HTTPS origin, relying party ID, challenge,
   signature, owner binding and user verification. Use short-lived, single-use

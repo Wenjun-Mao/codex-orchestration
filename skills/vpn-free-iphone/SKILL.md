@@ -10,15 +10,27 @@ code, data, accounts, enrollment, services or network access. The checks in the
 guides describe future work. Do not run a rollout or invoke another workflow.
 
 Start with the [short brief](references/Passkey-Access-for-Existing-Apps.md).
-Use the [full guide](references/VPN-Free-iPhone-Access.md) as needed to compare
-data paths, choose checks or plan recovery. Both guides are bundled.
+For first-time public access or changes to authentication, permissions or
+network exposure, read the relevant sections of the
+[full guide](references/VPN-Free-iPhone-Access.md) before recommending a plan.
+For compatible updates, consult it only as needed.
 
 ## Start with this app
+
+Resolve what you can from the project, existing decisions and observable
+evidence. Involve the owner only for material decisions, required approvals
+and actions that genuinely require their presence. Do not turn internal
+verification into additional owner steps.
 
 Find the owner's everyday tasks and prior decisions in the conversation and
 project. Inspect the current UI, authorization, data flow and deployment.
 For an existing installation, first identify what changed and which checks
 already passed. Distinguish verified facts from assumptions.
+
+Check what the owner can still read or save if the host sleeps, restarts or
+loses connectivity, and what recovers automatically. Raise availability
+concerns or propose extra infrastructure only if the current setup falls
+short of the owner's needs.
 
 Recommend one approach. Reuse the current interface and existing passkey or
 other maintained sign-in support where they fit. Decide how the phone gets

@@ -39,10 +39,12 @@ edition are separate events.
 Plan the following stages for an authorized implementation.
 
 1. **Before the phone visit**, prepare rollback and an isolated fictional
-   sample. Verify that the installed build reveals no private data when signed
-   out and keeps enrollment private. Test session expiry, revocation and
-   shutdown through restart. If writes are allowed, interrupt a sample save
-   and verify recovery.
+   sample. Use test substitutes or block calls to live providers so the app
+   and its background jobs cannot send real emails, incur API charges or
+   publish content. Verify that the installed build reveals no private data
+   when signed out and keeps enrollment private. Test session expiry,
+   revocation and shutdown through restart. If writes are allowed, interrupt
+   a sample save and verify recovery.
 2. **With the owner**, use one trusted link. Enroll privately on the final
    origin only if needed. Close enrollment and clear setup sessions before
    opening the locked sample. The owner handles passkey prompts and confirms
