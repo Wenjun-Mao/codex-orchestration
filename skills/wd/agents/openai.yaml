@@ -1,0 +1,6 @@
+interface:
+  display_name: "WD Storage"
+  short_description: "Copy, archive or restore files on WD My Cloud"
+  default_prompt: "Use $wd to archive the selected files and verify that they can be restored."
+policy:
+  allow_implicit_invocation: false

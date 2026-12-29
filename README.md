@@ -21,6 +21,7 @@ Root `docs/` holds repository-wide decisions, consultations and the
 | Relay App Check | Repo-local native Stop-hook check with one disposable worker | [skills/relay-app-check](skills/relay-app-check/SKILL.md) |
 | VPN-Free iPhone Access | Invoke `$vpn-free-iphone` to plan access to a private web app from an iPhone | [skills/vpn-free-iphone](skills/vpn-free-iphone/SKILL.md) |
 | Hysteria Transfer | Copy and verify a file between a Mac and a Windows or Linux peer through Hysteria | [skills/hysteria-transfer](skills/hysteria-transfer/SKILL.md) |
+| WD Storage | Use `$wd` to locate the mounted share, copy files, or archive and restore project material | [skills/wd](skills/wd/SKILL.md) |
 
 Repository `skills/` is the authoring source, not a Codex discovery or installation
 location. Deploy changes deliberately to the user's skill location; do not maintain
