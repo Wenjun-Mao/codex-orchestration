@@ -249,9 +249,16 @@ def stop(proc):
 
 
 def bindings(relay, port):
-    result = subprocess.check_output(SSH + ["-n", "-o", "ClearAllForwardings=yes",
-                                     relay, f"ss -H -ltn 'sport = :{port}'"],
-                                     timeout=25, text=True)
+    # A short SSH outage during cleanup must not restart a verified file copy.
+    command = SSH + ["-n", "-o", "ClearAllForwardings=yes", relay,
+                     f"ss -H -ltn 'sport = :{port}'"]
+    try:
+        result = subprocess.check_output(command, timeout=25, text=True)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+        if isinstance(exc, subprocess.CalledProcessError) and exc.returncode != 255:
+            raise
+        time.sleep(2)
+        result = subprocess.check_output(command, timeout=25, text=True)
     return [line.split()[3] for line in result.splitlines()]
 
 
