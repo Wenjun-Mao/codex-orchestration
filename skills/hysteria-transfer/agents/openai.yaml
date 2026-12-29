@@ -1,0 +1,6 @@
+interface:
+  display_name: "Hysteria Transfer"
+  short_description: "Send or receive a file through an existing Hysteria relay"
+  default_prompt: "Use $hysteria-transfer to copy a file between this Mac and a remote computer."
+policy:
+  allow_implicit_invocation: false
