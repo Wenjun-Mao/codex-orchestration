@@ -1,9 +1,9 @@
 ---
-name: wd
+name: wd-copy-and-archive
 description: Locate the owner's WD My Cloud share on this Mac, copy files for direct use, or archive and restore project material with verification. Choose lossless compression when it saves time.
 ---
 
-# WD storage
+# WD · Copy, Archive & Restore
 
 Use the action the owner requested. For a location or feasibility question,
 return the path or recommendation without writing anything. Copy by default.
