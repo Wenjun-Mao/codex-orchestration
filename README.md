@@ -46,6 +46,7 @@ remain historical; optional grilling and reminder-expiry changes are still defer
 - Flow reference validation: `npm --prefix plugins/flow run validate`.
 - Flow regression suite: `npm --prefix plugins/flow test`.
 - Relay App Check helper fixtures: `node --test skills/relay-app-check/scripts/*.test.mjs`.
+- Run Hysteria Transfer's offline tests with `python3 -B -m unittest discover -s skills/hysteria-transfer/tests`.
 
 Relay releases use `relay/vVERSION` tags. Historical `vVERSION` tags belong to Flow
 and retain the original root layout. Neither product is published to npm.

@@ -33,7 +33,7 @@ Mac → peer and `receive` for peer → Mac. Pass the source first in both
 directions. Quote paths literally, including spaces and non-ASCII names.
 
 ```sh
-caffeinate -i python3 "$skill_dir/scripts/transfer.py" "$direction" \
+caffeinate -i python3 -B "$skill_dir/scripts/transfer.py" "$direction" \
   --peer "$peer" --platform "$platform" --relay "$relay" \
   --socks-port "$port" "$source_file" "$destination_file"
 ```
@@ -49,14 +49,23 @@ The file streams over TLS without staging a copy on the relay. The helper
 checks space, verifies any partial prefix, compares the finished SHA-256
 and publishes the verified file without replacing an existing one.
 
-Stay with the transfer. For long copies, report meaningful progress and an
-ETA from the measured rate. If SSH drops, check the destination and any
-active copy before retrying. The helper makes up to three attempts for
-connection failures. Rerunning the same command reuses a verified partial
-or recognizes an identical complete file. Preserve conflicting files and
-stop on a verification failure.
+Stay with the transfer. The Mac shows the current phase from setup onward.
+For long copies, report progress and an ETA from the measured rate.
 
-Report the destination, size and verification result. Exit code 2 with a
-verified file receipt means relay cleanup still needs checking. Verify that
-specific port over SSH before retrying anything. Never stop an unrelated
-listener or remove another transfer's partial file.
+The helper makes up to three attempts for connection failures, including
+SSH setup timeouts. Before retrying it stops its own SSH processes and
+checks that the relay listener is gone. Each attempt verifies the partial
+prefix or recognizes an identical complete file. Before a manual restart,
+check the destination and any active copy. Stop on a path conflict, peer
+refusal, failed verification or uncertain cleanup.
+
+Report the destination, size, SHA-256 result and cleanup status. The receipt
+shows the attempt count and total elapsed time. For the final attempt,
+`bytes_transferred` excludes the verified prefix. `phase_seconds` separates
+setup, data, verification and cleanup, with earlier attempts and delays
+under `retries`. Report a transfer rate only when both payload bytes and
+data time are positive.
+
+Exit code 2 means the file verified but cleanup is unconfirmed. Check only
+the reported process or relay port. Never resend a verified file to fix
+cleanup, stop an unrelated listener or remove another transfer's partial.
