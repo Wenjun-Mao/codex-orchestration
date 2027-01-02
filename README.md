@@ -19,6 +19,7 @@ Root `docs/` holds repository-wide decisions, consultations and the
 | External Consultation | Prepare, review and integrate outside consultation | [skills/external-consultation](skills/external-consultation/SKILL.md) |
 | Codex Usage Retrospective | Explicitly invoked, read-only review of recent Codex work | [skills/codex-usage-retrospective](skills/codex-usage-retrospective/SKILL.md) |
 | Relay App Check | Repo-local native Stop-hook check with one disposable worker | [skills/relay-app-check](skills/relay-app-check/SKILL.md) |
+| Upstream PR | Use `$upstream-pr` to assess a contribution, prepare a focused patch or get an independent pre-submission review | [skills/upstream-pr](skills/upstream-pr/SKILL.md) |
 | VPN-Free iPhone Access | Invoke `$vpn-free-iphone` to plan access to a private web app from an iPhone | [skills/vpn-free-iphone](skills/vpn-free-iphone/SKILL.md) |
 | Hysteria Transfer | Copy and verify a file between a Mac and a Windows or Linux peer through Hysteria | [skills/hysteria-transfer](skills/hysteria-transfer/SKILL.md) |
 | WD · Copy, Archive & Restore | Use `$wd-copy-and-archive` to locate WD My Cloud and verify file transfers and restores | [skills/wd-copy-and-archive](skills/wd-copy-and-archive/SKILL.md) |
